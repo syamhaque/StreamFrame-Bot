@@ -1,0 +1,5 @@
+# Core timing bot works with stdlib only (no installs needed).
+# Install these to enable the inventory-based early-close feature:
+browser-cookie3>=0.19.0   # reads Twitch auth token from your Chrome session
+requests>=2.31.0          # makes the Twitch GQL API call
+certifi>=2024.0.0         # SSL certificates for macOS Python
